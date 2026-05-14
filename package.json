@@ -1,0 +1,19 @@
+{
+  "name": "supercharged-langgraph-pr-review-agent",
+  "version": "1.0.0",
+  "description": "LangGraph JS PR review agent using Claude via AWS Bedrock",
+  "type": "module",
+  "main": "agent.mjs",
+  "scripts": {
+    "start": "node agent.mjs"
+  },
+  "dependencies": {
+    "@langchain/aws": "^0.1.4",
+    "@langchain/core": "^0.3.44",
+    "@langchain/langgraph": "^0.2.57",
+    "diff2html": "^3.4.56",
+    "dotenv": "^16.4.5",
+    "node-fetch": "^3.3.2",
+    "zod": "^3.23.8"
+  }
+}
